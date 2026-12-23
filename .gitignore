@@ -1,0 +1,33 @@
+# Segredos
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+google-services.json
+GoogleService-Info.plist
+firebase_options.dart
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Dados locais
+*.db
+*.sqlite3
+*.lock
+!pubspec.lock
+uploads/
+documentos/
+
+# Node
+node_modules/
+dist/
+
+# Editor e sistema
+.idea/
+.vscode/
+.DS_Store
